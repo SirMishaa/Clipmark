@@ -154,8 +154,8 @@ const formatReadingTime = (seconds: number | null): string => {
                 >
                     <div class="relative aspect-video overflow-hidden bg-muted">
                         <img
-                            v-if="bookmark.bookmarkable?.featured_image_url"
-                            :src="bookmark.bookmarkable?.featured_image_url"
+                            v-if="bookmark.featured_image_url || bookmark.bookmarkable?.featured_image_url"
+                            :src="(bookmark.featured_image_url || bookmark.bookmarkable?.featured_image_url) ?? undefined"
                             :alt="
                                 bookmark.title || bookmark.bookmarkable?.title
                             "
@@ -277,14 +277,8 @@ const formatReadingTime = (seconds: number | null): string => {
                                 class="relative size-32 flex-shrink-0 overflow-hidden rounded-lg bg-muted"
                             >
                                 <img
-                                    v-if="
-                                        bookmark.bookmarkable
-                                            ?.featured_image_url
-                                    "
-                                    :src="
-                                        bookmark.bookmarkable
-                                            ?.featured_image_url
-                                    "
+                                    v-if="bookmark.featured_image_url || bookmark.bookmarkable?.featured_image_url"
+                                    :src="(bookmark.featured_image_url || bookmark.bookmarkable?.featured_image_url) ?? undefined"
                                     :alt="
                                         bookmark.title ||
                                         bookmark.bookmarkable?.title

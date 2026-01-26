@@ -3,6 +3,8 @@ includes:
     - vendor/nesbot/carbon/extension.neon
 
 parameters:
+    editorUrlTitle: '%%relFile%%:%%line%%'
+    editorUrl: 'phpstorm://open?file=%%file%%&line=%%line%%' # 'vscode://file/%%file%%:%%line%%'
     paths:
         - app/
     level: 8

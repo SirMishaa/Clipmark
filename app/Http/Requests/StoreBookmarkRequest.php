@@ -25,6 +25,7 @@ class StoreBookmarkRequest extends FormRequest
             'url' => ['required', 'url', 'max:2048'],
             'title' => ['nullable', 'string', 'max:255'],
             'excerpt' => ['nullable', 'string', 'max:1000'],
+            'featured_image_url' => ['nullable', 'url', 'max:2048'],
             'is_starred' => ['sometimes', 'boolean'],
             'is_read' => ['sometimes', 'boolean'],
         ];

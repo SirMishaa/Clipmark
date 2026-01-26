@@ -70,7 +70,6 @@ class BookmarkController extends Controller
             'title' => $metadata->title,
             'excerpt' => $metadata->description,
             'featured_image_url' => $metadata->image,
-            /** Not implemented in the scraper yet */
             'author' => $metadata->author,
             'site_name' => $metadata->siteName,
         ];
@@ -91,6 +90,7 @@ class BookmarkController extends Controller
             'url' => $validated['url'],
             'title' => $validated['title'] ?? null,
             'excerpt' => $validated['excerpt'] ?? null,
+            'featured_image_url' => $validated['featured_image_url'] ?? null,
             'is_starred' => $validated['is_starred'] ?? false,
             'is_read' => $validated['is_read'] ?? false,
             'saved_at' => now(),

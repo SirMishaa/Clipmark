@@ -261,6 +261,13 @@ const handlePasteLink = (event: ClipboardEvent) => {
                     <InputError :message="errors.excerpt" />
                 </div>
 
+                <!-- Hidden field for featured image URL -->
+                <input
+                    type="hidden"
+                    name="featured_image_url"
+                    :value="previewData?.featured_image_url || ''"
+                />
+
                 <!-- Star Checkbox -->
                 <div
                     class="flex items-center gap-3 rounded-lg border border-border bg-muted/30 p-4"

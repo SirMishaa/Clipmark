@@ -11,6 +11,7 @@ declare global {
             title: string | null;
             url: string;
             excerpt: string | null;
+            featured_image_url: string | null;
             is_starred: boolean;
             is_read: boolean;
             is_archived: boolean;

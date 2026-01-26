@@ -29,6 +29,7 @@ class Bookmark extends Model
         'bookmarkable_id',
         'title',
         'excerpt',
+        'featured_image_url',
         'is_starred',
         'is_read',
         'is_archived',
